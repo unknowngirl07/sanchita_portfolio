@@ -1,0 +1,551 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Official portfolio of Sanchita Chindake, Computer Science Engineering student at TKIET.">
+    <meta name="theme-color" content="#0d0f1e">
+
+    <title>Sanchita Chindake | Developer Portfolio</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- JavaScript -->
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+<header class="header">
+    <nav class="navbar container">
+
+        <a href="#home" class="logo">SC<span>.</span></a>
+
+        <button class="menu-toggle" id="menuToggle"
+            aria-label="Open navigation"
+            aria-expanded="false">
+            ☰
+        </button>
+
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#resume">Achievements</a></li>
+            <li>
+                <a href="assets/Sanchita-Resume.pdf"
+                   download="Sanchita-Chindake-Resume.pdf">
+                    Resume
+                </a>
+            </li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+
+    </nav>
+</header>
+
+
+<!-- HOME SECTION -->
+<main>
+
+<section id="home" class="hero section-space">
+
+    <div class="container hero-grid">
+
+        <div class="hero-content reveal">
+
+            <span class="eyebrow">
+                <span class="status-dot"></span>
+                WELCOME TO MY DIGITAL SPACE
+            </span>
+
+            <h1>
+                Sanchita<br>
+                <span>Bandopant Chindake</span>
+            </h1>
+
+            <h2 class="hero-role">
+                I'm a <span id="typing"></span><span class="cursor">|</span>
+            </h2>
+
+            <p class="hero-description">
+                Second-year B.Tech Computer Science and Engineering
+                student aiming to become a software engineer.
+                Passionate about programming, problem solving
+                and exploring new technologies.
+            </p>
+            <div class="hero-buttons">
+                <a href="#projects" class="btn primary-btn">
+                    Explore My Work ↗
+                </a>
+
+                <a href="assets/sanchitaresume.pdf"
+                   class="btn secondary-btn"
+                   download="Sanchita-Chindake-Resume.pdf">
+                    Download Resume ↓
+                </a>
+
+                <a href="#contact" class="btn secondary-btn">
+                    Contact Me
+                </a>
+            </div>
+            <div class="hero-note">
+                <span>Based in Maharashtra, India</span>
+                <span class="gold">✦</span>
+                <span>Open to learning opportunities</span>
+            </div>
+
+        </div>
+
+        <div class="hero-visual reveal">
+
+            <div class="profile-card">
+
+                <img src="assets/profile.png"
+                      alt="Sanchita Profile"
+                      class="profile-photo">
+
+                <div class="profile-line"></div>
+
+                <p>LEARN. BUILD. GROW.</p>
+
+                <h3>Turning ideas<br>into technology.</h3>
+
+                <span class="profile-year">CSE STUDENT · TKIET</span>
+
+            </div>
+
+            <div class="floating-star star-one">✦</div>
+            <div class="floating-star star-two">✧</div>
+
+        </div>
+
+    </div>
+
+    <!-- Decorative Road -->
+    <div class="container">
+        <svg class="road" viewBox="0 0 600 36"
+             preserveAspectRatio="none" aria-hidden="true">
+            <path d="M0 18 H600"/>
+        </svg>
+    </div>
+
+</section>
+
+
+<!-- ABOUT SECTION -->
+<section id="about" class="section-space section-border">
+
+    <div class="container">
+
+        <span class="section-label">01 / INTRODUCTION</span>
+
+        <h2 class="section-title">
+            About <span>Me</span>
+        </h2>
+
+        <div class="about-grid">
+
+            <div class="about-main reveal">
+
+                <h3>Curious mind. Creative thinking. Continuous learning.</h3>
+
+                <p>
+                    I am a second-year B.Tech student in Computer Science
+                    and Engineering at Tatyasaheb Kore Institute of
+                    Engineering and Technology, Warananagar.
+                </p>
+
+                <p>
+                    I am focused on building my career and growing
+                    beyond it. My goal is to become a software engineer,
+                    and I am continuously working to improve my
+                    programming knowledge and critical thinking.
+                </p>
+
+                <p>
+                    I enjoy exploring technology, participating in
+                    coding activities and transforming ideas into
+                    meaningful projects.
+                </p>
+
+            </div>
+
+            <div class="about-details reveal">
+
+                <div class="detail-item">
+                    <span>EDUCATION</span>
+                    <h4>B.Tech CSE</h4>
+                </div>
+
+                <div class="detail-item">
+                    <span>INSTITUTE</span>
+                    <h4>TKIET, Warananagar</h4>
+                </div>
+
+                <div class="detail-item">
+                    <span>CAREER GOAL</span>
+                    <h4>Software Engineer</h4>
+                </div>
+
+                <div class="detail-item">
+                    <span>LOCATION</span>
+                    <h4>Kolhapur, Maharashtra</h4>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- SKILLS SECTION -->
+<section id="skills" class="section-space section-border">
+
+    <div class="container">
+
+        <span class="section-label">02 / WHAT I KNOW</span>
+
+        <h2 class="section-title">
+            Technical <span>Skills</span>
+        </h2>
+
+        <p class="section-intro">
+            Technologies and concepts I am learning and developing
+            through practice and academic projects.
+        </p>
+
+        <div class="skills-grid">
+
+            <div class="skill-card reveal">
+                <span class="skill-number">01</span>
+                <h3>C Programming</h3>
+                <p>Programming fundamentals and problem solving.</p>
+            </div>
+
+            <div class="skill-card reveal">
+                <span class="skill-number">02</span>
+                <h3>C++</h3>
+                <p>Object-oriented programming and coding practice.</p>
+            </div>
+
+            <div class="skill-card reveal">
+                <span class="skill-number">03</span>
+                <h3>Python</h3>
+                <p>Basic programming and fundamental concepts.</p>
+            </div>
+
+            <div class="skill-card reveal">
+                <span class="skill-number">04</span>
+                <h3>HTML</h3>
+                <p>Building structured web pages.</p>
+            </div>
+
+            <div class="skill-card reveal">
+                <span class="skill-number">05</span>
+                <h3>CSS</h3>
+                <p>Website styling and responsive layouts.</p>
+            </div>
+
+            <div class="skill-card reveal">
+                <span class="skill-number">06</span>
+                <h3>Data Structures</h3>
+                <p>Basic DSA concepts and logical thinking.</p>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- PROJECTS SECTION -->
+<section id="projects" class="section-space section-border">
+
+    <div class="container">
+
+        <span class="section-label">03 / WHAT I HAVE BUILT</span>
+
+        <h2 class="section-title">
+            Featured <span>Projects</span>
+        </h2>
+
+        <p class="section-intro">
+            Academic projects and creative ideas developed
+            through learning and teamwork.
+        </p>
+
+        <div class="projects-grid">
+
+            <article class="project-card reveal">
+
+                <div class="project-top">
+                    <span>PROJECT 01</span>
+                    <span class="project-icon">↗</span>
+                </div>
+
+                <div class="project-illustration road-icon">〰</div>
+
+                <h3>Smart Road for Electric Cars</h3>
+
+                <p>
+                    A project concept for roads that charge electric
+                    vehicles wirelessly while they travel, helping
+                    reduce the need for frequent charging stops.
+                </p>
+
+                <div class="project-tags">
+                    <span>Wireless Charging</span>
+                    <span>Electric Vehicles</span>
+                    <span>PBL</span>
+                </div>
+
+                <div class="project-footer">
+                    <span>TKIET · May 2026</span>
+                    <span>Academic Project</span>
+                </div>
+
+            </article>
+
+
+            <article class="project-card reveal">
+
+                <div class="project-top">
+                    <span>PROJECT 02</span>
+                    <span class="project-icon">↗</span>
+                </div>
+
+                <div class="project-illustration build-icon">⌂</div>
+
+                <h3>Build Connect</h3>
+
+                <p>
+                    A website concept designed to connect
+                    construction workers with people who need
+                    construction-related services.
+                </p>
+
+                <div class="project-tags">
+                    <span>HTML</span>
+                    <span>Web Development</span>
+                    <span>Website Concept</span>
+                </div>
+
+                <div class="project-footer">
+                    <span>College Mini Project</span>
+                    <span>In Development</span>
+                </div>
+
+            </article>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- EDUCATION AND ACHIEVEMENTS -->
+<section id="resume" class="section-space section-border">
+
+    <div class="container">
+
+        <span class="section-label">04 / MY JOURNEY</span>
+
+        <h2 class="section-title">
+            Education & <span>Achievements</span>
+        </h2>
+
+        <div class="resume-grid">
+
+            <div class="resume-column reveal">
+
+                <h3 class="sub-heading">Education</h3>
+
+                <div class="timeline-item">
+                    <span class="timeline-date">CURRENTLY PURSUING</span>
+                    <h3>B.Tech - Computer Science and Engineering</h3>
+                    <p>
+                        Tatyasaheb Kore Institute of Engineering
+                        and Technology, Warananagar.
+                    </p>
+                </div>
+
+                <h3 class="sub-heading interests-heading">Interests</h3>
+
+                <ul class="interest-list">
+                    <li>Technology and programming</li>
+                    <li>History and historical places</li>
+                    <li>History puzzles</li>
+                    <li>Learning new technologies</li>
+                </ul>
+
+            </div>
+
+
+            <div class="resume-column reveal">
+
+                <h3 class="sub-heading">Certificates & Recognition</h3>
+
+                <div class="achievement">
+
+                    <span class="achievement-date">28 MARCH 2026</span>
+
+                    <h4>Third Position – Level Up Series Part II</h4>
+
+                    <p>
+                        Coding competition organized by
+                        TKIET CodeByte Coding Club.
+                    </p>
+
+                </div>
+
+
+                <div class="achievement">
+
+                    <span class="achievement-date">09 MAY 2026</span>
+
+                    <h4>Code Mantra</h4>
+
+                    <p>
+                        Participation in an inter-college
+                        coding competition.
+                    </p>
+
+                </div>
+
+
+                <div class="achievement">
+
+                    <span class="achievement-date">23 MAY 2026</span>
+
+                    <h4>Warana PBL Award</h4>
+
+                    <p>
+                        Participation for Smart Road for Electric Cars.
+                    </p>
+
+                </div>
+
+
+                <div class="achievement">
+
+                    <span class="achievement-date">18 SEPTEMBER 2025</span>
+
+                    <h4>Certificate of Appreciation</h4>
+
+                    <p>
+                        Poster presentation on fixing the ozone layer
+                        and reducing climate change, World Ozone Day.
+                    </p>
+
+                </div>
+
+                <a class="text-link"
+                   href="https://drive.google.com/file/d/13M1kkpMDPaAuDz1qblxKrKNTIxSIp3b4/view?usp=drivesdk"
+                   target="_blank" rel="noopener noreferrer">
+                    View all certificates ↗
+                </a>
+
+            </div>
+
+        </div>
+
+        <div class="resume-download reveal">
+            <a href="assets/sanchitaresume.pdf"
+               class="btn primary-btn"
+               download="Sanchita-Chindake-Resume.pdf">
+                Download Resume ↓
+            </a>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- CONTACT SECTION -->
+<section id="contact" class="section-space section-border">
+
+    <div class="container">
+
+        <span class="section-label">05 / GET IN TOUCH</span>
+
+        <h2 class="section-title">
+            Let's <span>Connect</span>
+        </h2>
+
+        <div class="contact-box reveal">
+
+            <h3>Have an idea or opportunity?</h3>
+
+            <p>
+                I would be happy to connect, learn and explore
+                new opportunities in technology.
+            </p>
+
+            <a class="btn primary-btn"
+               href="mailto:sanchitachindake11@gmail.com">
+                Send Me an Email ↗
+            </a>
+
+            <div class="contact-links">
+
+                <a href="mailto:sanchitachindake11@gmail.com">
+                    Email
+                </a>
+
+                <a href="https://github.com/unknowngirl07"
+                   target="_blank" rel="noopener noreferrer">
+                    GitHub ↗
+                </a>
+
+                <a href="https://www.linkedin.com/in/sanchita-chindake-763b0837b"
+                   target="_blank" rel="noopener noreferrer">
+                    LinkedIn ↗
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+</main>
+
+
+<!-- FOOTER -->
+<footer class="footer">
+
+    <div class="container footer-content">
+
+        <a href="#home" class="logo">SC<span>.</span></a>
+
+        <p>Designed and developed by Sanchita Chindake.</p>
+
+        <p>© <span id="year"></span> All rights reserved.</p>
+
+        <a href="#home" class="back-top">Back to top ↑</a>
+
+    </div>
+
+</footer>
+
+</body>
+</html>
